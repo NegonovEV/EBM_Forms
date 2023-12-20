@@ -56,6 +56,7 @@
             this.button4 = new System.Windows.Forms.Button();
             this.listBox1 = new System.Windows.Forms.ListBox();
             this.progressBar1 = new System.Windows.Forms.ProgressBar();
+            this.label7 = new System.Windows.Forms.Label();
             ((System.ComponentModel.ISupportInitialize)(this.numericUpDown1)).BeginInit();
             this.SuspendLayout();
             // 
@@ -181,7 +182,7 @@
             // numericUpDown1
             // 
             this.numericUpDown1.Font = new System.Drawing.Font("Arial", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.numericUpDown1.Location = new System.Drawing.Point(991, 208);
+            this.numericUpDown1.Location = new System.Drawing.Point(1068, 206);
             this.numericUpDown1.Maximum = new decimal(new int[] {
             254,
             0,
@@ -206,11 +207,11 @@
             // 
             this.label14.AutoSize = true;
             this.label14.Font = new System.Drawing.Font("Arial", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.label14.Location = new System.Drawing.Point(922, 214);
+            this.label14.Location = new System.Drawing.Point(901, 208);
             this.label14.Name = "label14";
-            this.label14.Size = new System.Drawing.Size(47, 16);
+            this.label14.Size = new System.Drawing.Size(161, 16);
             this.label14.TabIndex = 45;
-            this.label14.Text = "Адрес";
+            this.label14.Text = "Адрес/Сканировать по-";
             this.label14.Click += new System.EventHandler(this.label14_Click);
             // 
             // comboBox1
@@ -312,7 +313,7 @@
             // 
             // button4
             // 
-            this.button4.Location = new System.Drawing.Point(1079, 550);
+            this.button4.Location = new System.Drawing.Point(1079, 576);
             this.button4.Name = "button4";
             this.button4.Size = new System.Drawing.Size(75, 23);
             this.button4.TabIndex = 59;
@@ -324,23 +325,33 @@
             // 
             this.listBox1.FormattingEnabled = true;
             this.listBox1.ItemHeight = 16;
-            this.listBox1.Location = new System.Drawing.Point(973, 332);
+            this.listBox1.Location = new System.Drawing.Point(973, 358);
             this.listBox1.Name = "listBox1";
             this.listBox1.Size = new System.Drawing.Size(181, 212);
             this.listBox1.TabIndex = 60;
             // 
             // progressBar1
             // 
-            this.progressBar1.Location = new System.Drawing.Point(973, 550);
+            this.progressBar1.Location = new System.Drawing.Point(973, 576);
             this.progressBar1.Name = "progressBar1";
             this.progressBar1.Size = new System.Drawing.Size(100, 23);
             this.progressBar1.TabIndex = 61;
+            // 
+            // label7
+            // 
+            this.label7.AutoSize = true;
+            this.label7.Location = new System.Drawing.Point(998, 339);
+            this.label7.Name = "label7";
+            this.label7.Size = new System.Drawing.Size(138, 16);
+            this.label7.TabIndex = 62;
+            this.label7.Text = "ModbusRTU Scanner";
             // 
             // Form2
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(1188, 671);
+            this.Controls.Add(this.label7);
             this.Controls.Add(this.progressBar1);
             this.Controls.Add(this.listBox1);
             this.Controls.Add(this.button4);
@@ -405,5 +416,6 @@
         private System.Windows.Forms.Button button4;
         private System.Windows.Forms.ListBox listBox1;
         private System.Windows.Forms.ProgressBar progressBar1;
+        private System.Windows.Forms.Label label7;
     }
 }
