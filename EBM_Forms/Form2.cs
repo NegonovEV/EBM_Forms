@@ -5,11 +5,15 @@ using System.Data;
 using System.Drawing;
 using System.IO.Ports;
 using System.Linq;
+using System.Net.NetworkInformation;
 using System.Net.Sockets;
+using System.Runtime.InteropServices;
 using System.Text;
-using System.Threading.Tasks;
+using System.Threading;
 using System.Windows.Forms;
 using Modbus.Device;
+using static System.Windows.Forms.VisualStyles.VisualStyleElement;
+using static System.Windows.Forms.VisualStyles.VisualStyleElement.ProgressBar;
 
 namespace EBM_Forms
 {
@@ -21,8 +25,38 @@ namespace EBM_Forms
             getavaialbleports();
             button1.Enabled = false;
             button2.Enabled = false;
-            
+            button4.Enabled = false;
         }
+        public void Scans()
+        {
+            byte slaveId = Convert.ToByte(numericUpDown1.Value);
+            ushort registerValue = 0;
+            ModbusSerialMaster master = ModbusSerialMaster.CreateRtu(serial);
+                for (byte n = 1; n < slaveId + 1;)
+                {
+                if (button4.Text == "Скан") { break; }
+                    progressBar1.Invoke((Action)delegate { progressBar1.PerformStep(); });
+                    try
+                    {
+                        ushort[] readHoldingRegistersRTU = master.ReadHoldingRegisters(n, registerValue, 2);
+                        if (readHoldingRegistersRTU[0] != 0)
+                        {
+                            listBox1.Invoke((Action)delegate { listBox1.Items.Add($"Адрес {n}"); });
+                            n++;
+                        }
+                    }
+                    catch (Exception)
+                    {
+                        n++;
+                    }
+                }
+                progressBar1.Invoke((Action)delegate { progressBar1.Value = 0; });
+                serial.Close();
+                button3.Invoke((Action)delegate { button3.Text = "Открыть COM"; });
+                button4.Invoke((Action)delegate { button4.Enabled = false; });
+                button4.Invoke((Action)delegate { button4.Text = "Скан"; });
+        }
+        
 
         void getavaialbleports()
         {
@@ -300,6 +334,7 @@ namespace EBM_Forms
                         {
                             textBox4.Text = $"Порт {comboBox12.Text} открыт.";
                             button3.Text = "Закрыть COM";
+                            button4.Enabled = true;
                         }
                     }
                 }
@@ -308,6 +343,7 @@ namespace EBM_Forms
                     button3.Text = "Открыть COM";
                     serial.Close();
                     textBox4.Text = $"Порт {comboBox12.Text} закрыт.";
+                    button4.Enabled = false;
                     button1.Enabled = false;
                     button2.Enabled = false;
                     button1.BackColor = Color.White;
@@ -318,6 +354,29 @@ namespace EBM_Forms
             {
                 textBox4.Text = "Несанкационированный доступ";
             }
+        }
+
+        private void button4_Click(object sender, EventArgs e)
+        {
+            if (button4.Text == "Скан")
+            {
+                button4.Text = "Стоп";
+                if (comboBox1.Text == "RTU")
+                {
+                    listBox1.Items.Clear();
+                    Thread myThread = new Thread(Scans);
+                    myThread.Start();
+                }
+            }
+            else if (button4.Text == "Стоп")
+            {
+                button4.Text = "Скан";
+            }
+        }
+
+        private void textBox6_TextChanged(object sender, EventArgs e)
+        {
+
         }
     }
 }
