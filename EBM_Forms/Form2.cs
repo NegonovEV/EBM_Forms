@@ -293,8 +293,8 @@ namespace EBM_Forms
                         serial.Handshake = Handshake.None;
                         serial.DataBits = 8;
                         serial.StopBits = StopBits.One;
-                        serial.ReadTimeout = 100;
-                        serial.WriteTimeout = 100;
+                        serial.ReadTimeout = 1000;
+                        serial.WriteTimeout = 1000;
                         serial.Open();
                         if (serial.IsOpen)
                         {
