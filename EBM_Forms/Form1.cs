@@ -26,6 +26,8 @@ namespace EBM_Forms
             button2.Enabled = false;
         }
 
+        Form2 F2;
+
         void getavaialbleports()
         {
             String[] ports = SerialPort.GetPortNames();
@@ -83,16 +85,23 @@ namespace EBM_Forms
 
         private void button1_Click(object sender, EventArgs e)
         {
-            serial.Write(CreateAlu06(Convert.ToByte(numericUpDown1.Value), 0x06, 0x0036, 0xAA55), 0, 8);
-            UInt16 btn1 = ReadReponse(serial);
-            if (btn1 == 43605)
+            try
             {
-                textBox2.Text = "Запись прошла успешно";
-                button1.BackColor = Color.Green;
+                serial.Write(CreateAlu06(Convert.ToByte(numericUpDown1.Value), 0x06, 0x0036, 0xAA55), 0, 8);
+                UInt16 btn1 = ReadReponse(serial);
+                if (btn1 == 43605)
+                {
+                    textBox2.Text = "Запись прошла успешно";
+                    button1.BackColor = Color.Green;
+                }
+                else
+                {
+                    button1.BackColor = Color.Red;
+                }
             }
-            else
+            catch (Exception ex) 
             {
-                button1.BackColor = Color.Red;
+                textBox2.Text = Convert.ToString(ex.Message);
             }
         }
         
@@ -114,6 +123,8 @@ namespace EBM_Forms
                         serial.Handshake = Handshake.None;
                         serial.DataBits = 8;
                         serial.StopBits = StopBits.One;
+                        serial.ReadTimeout = 100;
+                        serial.WriteTimeout = 100;
                         serial.Open();
                         if (serial.IsOpen)
                         {
@@ -353,7 +364,14 @@ namespace EBM_Forms
 
         private void button2_Click(object sender, EventArgs e)
         {
-            info(serial, numericUpDown1.Value);
+            try
+            {
+                info(serial, numericUpDown1.Value);
+            }
+            catch (Exception ex)
+            { 
+                textBox2.Text = Convert.ToString(ex.Message); 
+            }
         }
 
         private void comboBox2_SelectedIndexChanged(object sender, EventArgs e)
@@ -429,6 +447,17 @@ namespace EBM_Forms
         private void checkBox1_CheckedChanged(object sender, EventArgs e)
         {
             
+        }
+
+        private void терминалToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            F2 = new Form2();
+            F2.ShowDialog();
+        }
+
+        private void numericUpDown1_ValueChanged(object sender, EventArgs e)
+        {
+
         }
     }
 }
