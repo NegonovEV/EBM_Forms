@@ -1,0 +1,1 @@
+A program for firmware of EBM-B modules with the ability to work with Modbus TCP and Modbus RTU via a terminal. The terminal sends requests for 06 and 03 function code(Holding register). Supports the ability to scan the Modbus RTU bus.
