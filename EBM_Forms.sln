@@ -5,7 +5,7 @@ VisualStudioVersion = 17.4.33122.133
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EBM_Forms", "EBM_Forms\EBM_Forms.csproj", "{BD822544-756E-442B-9AFB-EC67BF08AB94}"
 EndProject
-Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "EBM", "EBM\EBM.vdproj", "{7A78F274-221D-4759-90C1-AAD4D9290E12}"
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "installer", "installer\installer.vdproj", "{2F6AF8F4-D7DD-4D7B-9DEC-61E456E92BEB}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -17,9 +17,9 @@ Global
 		{BD822544-756E-442B-9AFB-EC67BF08AB94}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{BD822544-756E-442B-9AFB-EC67BF08AB94}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{BD822544-756E-442B-9AFB-EC67BF08AB94}.Release|Any CPU.Build.0 = Release|Any CPU
-		{7A78F274-221D-4759-90C1-AAD4D9290E12}.Debug|Any CPU.ActiveCfg = Debug
-		{7A78F274-221D-4759-90C1-AAD4D9290E12}.Release|Any CPU.ActiveCfg = Release
-		{7A78F274-221D-4759-90C1-AAD4D9290E12}.Release|Any CPU.Build.0 = Release
+		{2F6AF8F4-D7DD-4D7B-9DEC-61E456E92BEB}.Debug|Any CPU.ActiveCfg = Debug
+		{2F6AF8F4-D7DD-4D7B-9DEC-61E456E92BEB}.Release|Any CPU.ActiveCfg = Release
+		{2F6AF8F4-D7DD-4D7B-9DEC-61E456E92BEB}.Release|Any CPU.Build.0 = Release
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

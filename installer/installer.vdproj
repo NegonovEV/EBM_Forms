@@ -3,7 +3,7 @@
 "VSVersion" = "3:800"
 "ProjectType" = "8:{978C614F-708E-4E1A-B201-565925725DBA}"
 "IsWebType" = "8:FALSE"
-"ProjectName" = "8:EBM"
+"ProjectName" = "8:installer"
 "LanguageId" = "3:1049"
 "CodePage" = "3:1251"
 "UILanguageId" = "3:1049"
@@ -15,44 +15,50 @@
     {
         "Entry"
         {
-        "MsmKey" = "8:_07E08315A24D430AA291F8844ACB5F0E"
+        "MsmKey" = "8:_40D13B88EAF1490089FB9D73070F6D70"
         "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
         {
-        "MsmKey" = "8:_19CA4A1F54171703B104E4E5607D0A72"
-        "OwnerKey" = "8:_36464A7636A34753B0B5DD5126AC9479"
+        "MsmKey" = "8:_55D5BDF819265BAB915C80D2C8CF409E"
+        "OwnerKey" = "8:_9DAA5F2417F045EA997802FBE8A6F50D"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
         {
-        "MsmKey" = "8:_2B355767129D44162BAA285A7B361DD8"
-        "OwnerKey" = "8:_36464A7636A34753B0B5DD5126AC9479"
+        "MsmKey" = "8:_9C747B90DF659C32E1A1FA203A00C87D"
+        "OwnerKey" = "8:_9DAA5F2417F045EA997802FBE8A6F50D"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
         {
-        "MsmKey" = "8:_36464A7636A34753B0B5DD5126AC9479"
+        "MsmKey" = "8:_9DAA5F2417F045EA997802FBE8A6F50D"
+        "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_C6E9DA0A4A3C480BADE49B5AE239AED5"
         "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
         {
         "MsmKey" = "8:_UNDEFINED"
-        "OwnerKey" = "8:_36464A7636A34753B0B5DD5126AC9479"
+        "OwnerKey" = "8:_55D5BDF819265BAB915C80D2C8CF409E"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
         {
         "MsmKey" = "8:_UNDEFINED"
-        "OwnerKey" = "8:_2B355767129D44162BAA285A7B361DD8"
+        "OwnerKey" = "8:_9DAA5F2417F045EA997802FBE8A6F50D"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
         {
         "MsmKey" = "8:_UNDEFINED"
-        "OwnerKey" = "8:_19CA4A1F54171703B104E4E5607D0A72"
+        "OwnerKey" = "8:_9C747B90DF659C32E1A1FA203A00C87D"
         "MsmSig" = "8:_UNDEFINED"
         }
     }
@@ -63,7 +69,7 @@
         "DisplayName" = "8:Debug"
         "IsDebugOnly" = "11:TRUE"
         "IsReleaseOnly" = "11:FALSE"
-        "OutputFilename" = "8:Debug\\EBM.msi"
+        "OutputFilename" = "8:Debug\\installer.msi"
         "PackageFilesAs" = "3:2"
         "PackageFileSize" = "3:-2147483648"
         "CabType" = "3:1"
@@ -73,29 +79,13 @@
         "PrivateKeyFile" = "8:"
         "TimeStampServer" = "8:"
         "InstallerBootstrapper" = "3:2"
-            "BootstrapperCfg:{63ACBE69-63AA-4F98-B2B6-99F9E24495F2}"
-            {
-            "Enabled" = "11:TRUE"
-            "PromptEnabled" = "11:TRUE"
-            "PrerequisitesLocation" = "2:1"
-            "Url" = "8:"
-            "ComponentsUrl" = "8:"
-                "Items"
-                {
-                    "{EDC2488A-8267-493A-A98E-7D9C3B36CDF3}:.NETFramework,Version=v4.7.2"
-                    {
-                    "Name" = "8:Microsoft .NET Framework 4.7.2 (x86 and x64)"
-                    "ProductCode" = "8:.NETFramework,Version=v4.7.2"
-                    }
-                }
-            }
         }
         "Release"
         {
         "DisplayName" = "8:Release"
         "IsDebugOnly" = "11:FALSE"
         "IsReleaseOnly" = "11:TRUE"
-        "OutputFilename" = "8:Release\\EBM.msi"
+        "OutputFilename" = "8:Release\\installer.msi"
         "PackageFilesAs" = "3:2"
         "PackageFileSize" = "3:-2147483648"
         "CabType" = "3:1"
@@ -105,22 +95,6 @@
         "PrivateKeyFile" = "8:"
         "TimeStampServer" = "8:"
         "InstallerBootstrapper" = "3:2"
-            "BootstrapperCfg:{63ACBE69-63AA-4F98-B2B6-99F9E24495F2}"
-            {
-            "Enabled" = "11:TRUE"
-            "PromptEnabled" = "11:TRUE"
-            "PrerequisitesLocation" = "2:1"
-            "Url" = "8:"
-            "ComponentsUrl" = "8:"
-                "Items"
-                {
-                    "{EDC2488A-8267-493A-A98E-7D9C3B36CDF3}:.NETFramework,Version=v4.7.2"
-                    {
-                    "Name" = "8:Microsoft .NET Framework 4.7.2 (x86 and x64)"
-                    "ProductCode" = "8:.NETFramework,Version=v4.7.2"
-                    }
-                }
-            }
         }
     }
     "Deployable"
@@ -138,7 +112,7 @@
         {
             "LaunchCondition"
             {
-                "{A06ECF26-33A3-4562-8140-9B0E340D4F24}:_35A15AE5985A45A1B52A1334BFFFA227"
+                "{A06ECF26-33A3-4562-8140-9B0E340D4F24}:_3137D6B7C4854470A65322D2F317661D"
                 {
                 "Name" = "8:.NET Framework"
                 "Message" = "8:[VSDNETMSG]"
@@ -150,12 +124,12 @@
         }
         "File"
         {
-            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_07E08315A24D430AA291F8844ACB5F0E"
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_40D13B88EAF1490089FB9D73070F6D70"
             {
-            "SourcePath" = "8:..\\..\\..\\..\\Downloads\\Lanburg_ICO.ico"
-            "TargetName" = "8:Lanburg_ICO.ico"
+            "SourcePath" = "8:..\\EBM_Forms\\Resources\\license.rtf"
+            "TargetName" = "8:license.rtf"
             "Tag" = "8:"
-            "Folder" = "8:_8805DC02A4EF4A62A3CF7BC70460F15B"
+            "Folder" = "8:_9C3239FAE7B149008B432B393889A18B"
             "Condition" = "8:"
             "Transitive" = "11:FALSE"
             "Vital" = "11:TRUE"
@@ -170,14 +144,14 @@
             "IsDependency" = "11:FALSE"
             "IsolateTo" = "8:"
             }
-            "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_19CA4A1F54171703B104E4E5607D0A72"
+            "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_55D5BDF819265BAB915C80D2C8CF409E"
             {
             "AssemblyRegister" = "3:1"
             "AssemblyIsInGAC" = "11:FALSE"
             "AssemblyAsmDisplayName" = "8:System.Net.Http, Version=4.2.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a"
                 "ScatterAssemblies"
                 {
-                    "_19CA4A1F54171703B104E4E5607D0A72"
+                    "_55D5BDF819265BAB915C80D2C8CF409E"
                     {
                     "Name" = "8:System.Net.Http.dll"
                     "Attributes" = "3:512"
@@ -186,7 +160,7 @@
             "SourcePath" = "8:System.Net.Http.dll"
             "TargetName" = "8:"
             "Tag" = "8:"
-            "Folder" = "8:_8805DC02A4EF4A62A3CF7BC70460F15B"
+            "Folder" = "8:_9C3239FAE7B149008B432B393889A18B"
             "Condition" = "8:"
             "Transitive" = "11:FALSE"
             "Vital" = "11:TRUE"
@@ -201,14 +175,14 @@
             "IsDependency" = "11:TRUE"
             "IsolateTo" = "8:"
             }
-            "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_2B355767129D44162BAA285A7B361DD8"
+            "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_9C747B90DF659C32E1A1FA203A00C87D"
             {
             "AssemblyRegister" = "3:1"
             "AssemblyIsInGAC" = "11:FALSE"
             "AssemblyAsmDisplayName" = "8:NModbus4, Version=2.1.0.0, Culture=neutral, processorArchitecture=MSIL"
                 "ScatterAssemblies"
                 {
-                    "_2B355767129D44162BAA285A7B361DD8"
+                    "_9C747B90DF659C32E1A1FA203A00C87D"
                     {
                     "Name" = "8:NModbus4.dll"
                     "Attributes" = "3:512"
@@ -217,7 +191,7 @@
             "SourcePath" = "8:NModbus4.dll"
             "TargetName" = "8:"
             "Tag" = "8:"
-            "Folder" = "8:_8805DC02A4EF4A62A3CF7BC70460F15B"
+            "Folder" = "8:_9C3239FAE7B149008B432B393889A18B"
             "Condition" = "8:"
             "Transitive" = "11:FALSE"
             "Vital" = "11:TRUE"
@@ -232,13 +206,44 @@
             "IsDependency" = "11:TRUE"
             "IsolateTo" = "8:"
             }
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_C6E9DA0A4A3C480BADE49B5AE239AED5"
+            {
+            "SourcePath" = "8:..\\EBM_Forms\\Resources\\icon.ico"
+            "TargetName" = "8:icon.ico"
+            "Tag" = "8:"
+            "Folder" = "8:_9C3239FAE7B149008B432B393889A18B"
+            "Condition" = "8:"
+            "Transitive" = "11:FALSE"
+            "Vital" = "11:TRUE"
+            "ReadOnly" = "11:FALSE"
+            "Hidden" = "11:FALSE"
+            "System" = "11:FALSE"
+            "Permanent" = "11:FALSE"
+            "SharedLegacy" = "11:FALSE"
+            "PackageAs" = "3:1"
+            "Register" = "3:1"
+            "Exclude" = "11:FALSE"
+            "IsDependency" = "11:FALSE"
+            "IsolateTo" = "8:"
+            }
         }
         "FileType"
         {
         }
         "Folder"
         {
-            "{3C67513D-01DD-4637-8A68-80971EB9504F}:_8805DC02A4EF4A62A3CF7BC70460F15B"
+            "{1525181F-901A-416C-8A58-119130FE478E}:_9330F4EB7B7647319CE3914AD3B83539"
+            {
+            "Name" = "8:#1916"
+            "AlwaysCreate" = "11:FALSE"
+            "Condition" = "8:"
+            "Transitive" = "11:FALSE"
+            "Property" = "8:DesktopFolder"
+                "Folders"
+                {
+                }
+            }
+            "{3C67513D-01DD-4637-8A68-80971EB9504F}:_9C3239FAE7B149008B432B393889A18B"
             {
             "DefaultLocation" = "8:[ProgramFilesFolder][Manufacturer]\\[ProductName]"
             "Name" = "8:#1925"
@@ -250,7 +255,7 @@
                 {
                 }
             }
-            "{1525181F-901A-416C-8A58-119130FE478E}:_C5EF21AA28634459B1ED3FA603EBA2F0"
+            "{1525181F-901A-416C-8A58-119130FE478E}:_BEF05E57C1774C3A815A9D7F16991969"
             {
             "Name" = "8:#1919"
             "AlwaysCreate" = "11:FALSE"
@@ -259,17 +264,17 @@
             "Property" = "8:ProgramMenuFolder"
                 "Folders"
                 {
-                }
-            }
-            "{1525181F-901A-416C-8A58-119130FE478E}:_E91FC536FCC04479825AB7F1B9DB985C"
-            {
-            "Name" = "8:#1916"
-            "AlwaysCreate" = "11:FALSE"
-            "Condition" = "8:"
-            "Transitive" = "11:FALSE"
-            "Property" = "8:DesktopFolder"
-                "Folders"
-                {
+                    "{9EF0B969-E518-4E46-987F-47570745A589}:_C0FDA70956A44AB6B62055FAE8355900"
+                    {
+                    "Name" = "8:EBM Upgrade"
+                    "AlwaysCreate" = "11:FALSE"
+                    "Condition" = "8:"
+                    "Transitive" = "11:FALSE"
+                    "Property" = "8:_ECF32F6909E1436980E0EE4780AD2F7F"
+                        "Folders"
+                        {
+                        }
+                    }
                 }
             }
         }
@@ -287,26 +292,26 @@
         "Product"
         {
         "Name" = "8:Microsoft Visual Studio"
-        "ProductName" = "8:EBM Terminal"
-        "ProductCode" = "8:{810CF181-FB03-45F4-87AF-38382CC9E90A}"
-        "PackageCode" = "8:{5DF76BF4-55C9-414E-8803-76468EAD683A}"
-        "UpgradeCode" = "8:{240C3F50-713D-4465-A410-8DD977EF38C3}"
-        "AspNetVersion" = "8:2.0.50727.0"
+        "ProductName" = "8:EBM Upgrade"
+        "ProductCode" = "8:{15AF238E-FB3C-4F87-B2CA-85723E062A36}"
+        "PackageCode" = "8:{903F56A5-CC29-4CBC-B0DE-583FDCD8E062}"
+        "UpgradeCode" = "8:{5E15930C-4F52-4C44-BD3F-BA56FAE17AB9}"
+        "AspNetVersion" = "8:4.0.30319.0"
         "RestartWWWService" = "11:FALSE"
         "RemovePreviousVersions" = "11:FALSE"
         "DetectNewerInstalledVersion" = "11:TRUE"
         "InstallAllUsers" = "11:FALSE"
-        "ProductVersion" = "8:1.2.0"
-        "Manufacturer" = "8:NegonovCompany"
+        "ProductVersion" = "8:1.3.1"
+        "Manufacturer" = "8:NEV Company"
         "ARPHELPTELEPHONE" = "8:"
         "ARPHELPLINK" = "8:"
-        "Title" = "8:EBM Terminal"
+        "Title" = "8:installer"
         "Subject" = "8:"
-        "ARPCONTACT" = "8:NegonovCompany"
+        "ARPCONTACT" = "8:Evgenii Negonov"
         "Keywords" = "8:"
         "ARPCOMMENTS" = "8:"
         "ARPURLINFOABOUT" = "8:"
-        "ARPPRODUCTICON" = "8:"
+        "ARPPRODUCTICON" = "8:_C6E9DA0A4A3C480BADE49B5AE239AED5"
         "ARPIconIndex" = "3:0"
         "SearchPath" = "8:"
         "UseSystemSearchPath" = "11:TRUE"
@@ -321,7 +326,7 @@
             {
                 "Keys"
                 {
-                    "{60EA8692-D2D5-43EB-80DC-7906BF13D6EF}:_1AD1683B829245CB895E2175EB47FAF3"
+                    "{60EA8692-D2D5-43EB-80DC-7906BF13D6EF}:_4D9A26D5AC104921ADDF555209BE6CEF"
                     {
                     "Name" = "8:Software"
                     "Condition" = "8:"
@@ -330,7 +335,7 @@
                     "Transitive" = "11:FALSE"
                         "Keys"
                         {
-                            "{60EA8692-D2D5-43EB-80DC-7906BF13D6EF}:_755E40B373004660B6CCE4A040A4C9AF"
+                            "{60EA8692-D2D5-43EB-80DC-7906BF13D6EF}:_C37B294426BE452A923487AACA22215A"
                             {
                             "Name" = "8:[Manufacturer]"
                             "Condition" = "8:"
@@ -355,7 +360,7 @@
             {
                 "Keys"
                 {
-                    "{60EA8692-D2D5-43EB-80DC-7906BF13D6EF}:_7E58A5EEBE5B4371867C225DA876EF5B"
+                    "{60EA8692-D2D5-43EB-80DC-7906BF13D6EF}:_1E19D06A0A2F4159B2560E4D636274A6"
                     {
                     "Name" = "8:Software"
                     "Condition" = "8:"
@@ -364,7 +369,7 @@
                     "Transitive" = "11:FALSE"
                         "Keys"
                         {
-                            "{60EA8692-D2D5-43EB-80DC-7906BF13D6EF}:_AA0E9DFBBBB44F999D294917A51F7B9D"
+                            "{60EA8692-D2D5-43EB-80DC-7906BF13D6EF}:_CC3FEB2AE4B34E21B0657CABF282B40F"
                             {
                             "Name" = "8:[Manufacturer]"
                             "Condition" = "8:"
@@ -409,51 +414,95 @@
         }
         "Shortcut"
         {
-            "{970C0BB2-C7D0-45D7-ABFA-7EC378858BC0}:_32F6E24574CF437CA95A5CED9C663176"
+            "{970C0BB2-C7D0-45D7-ABFA-7EC378858BC0}:_BA83BC6776E44F79B2EA48D340EF6ADE"
             {
-            "Name" = "8:EBM_Forms"
+            "Name" = "8:Upgrade EBM"
             "Arguments" = "8:"
             "Description" = "8:"
             "ShowCmd" = "3:1"
             "IconIndex" = "3:0"
             "Transitive" = "11:FALSE"
-            "Target" = "8:_36464A7636A34753B0B5DD5126AC9479"
-            "Folder" = "8:_E91FC536FCC04479825AB7F1B9DB985C"
-            "WorkingFolder" = "8:_8805DC02A4EF4A62A3CF7BC70460F15B"
-            "Icon" = "8:_07E08315A24D430AA291F8844ACB5F0E"
+            "Target" = "8:_9DAA5F2417F045EA997802FBE8A6F50D"
+            "Folder" = "8:_C0FDA70956A44AB6B62055FAE8355900"
+            "WorkingFolder" = "8:_9C3239FAE7B149008B432B393889A18B"
+            "Icon" = "8:_C6E9DA0A4A3C480BADE49B5AE239AED5"
             "Feature" = "8:"
             }
-            "{970C0BB2-C7D0-45D7-ABFA-7EC378858BC0}:_6B33E7D99D6340C0AAB472D0251BFE29"
+            "{970C0BB2-C7D0-45D7-ABFA-7EC378858BC0}:_C3B95BF0344E4216BDDA38782ECD3D8D"
             {
-            "Name" = "8:EBM_Forms"
+            "Name" = "8:Upgrade EBM"
             "Arguments" = "8:"
             "Description" = "8:"
             "ShowCmd" = "3:1"
             "IconIndex" = "3:0"
             "Transitive" = "11:FALSE"
-            "Target" = "8:_36464A7636A34753B0B5DD5126AC9479"
-            "Folder" = "8:_C5EF21AA28634459B1ED3FA603EBA2F0"
-            "WorkingFolder" = "8:_8805DC02A4EF4A62A3CF7BC70460F15B"
-            "Icon" = "8:_07E08315A24D430AA291F8844ACB5F0E"
+            "Target" = "8:_9DAA5F2417F045EA997802FBE8A6F50D"
+            "Folder" = "8:_9330F4EB7B7647319CE3914AD3B83539"
+            "WorkingFolder" = "8:_9C3239FAE7B149008B432B393889A18B"
+            "Icon" = "8:_C6E9DA0A4A3C480BADE49B5AE239AED5"
             "Feature" = "8:"
             }
         }
         "UserInterface"
         {
-            "{DF760B10-853B-4699-99F2-AFF7185B4A62}:_2E78EB7E830446689B20F9B9F4F4FBA1"
+            "{DF760B10-853B-4699-99F2-AFF7185B4A62}:_2483B855769849D6A2A8274E02D322BE"
+            {
+            "Name" = "8:#1902"
+            "Sequence" = "3:1"
+            "Attributes" = "3:3"
+                "Dialogs"
+                {
+                    "{688940B3-5CA9-4162-8DEE-2993FA9D8CBC}:_9DD41935EF3E48A0BA43173BF23E49F1"
+                    {
+                    "Sequence" = "3:100"
+                    "DisplayName" = "8:Готово"
+                    "UseDynamicProperties" = "11:TRUE"
+                    "IsDependency" = "11:FALSE"
+                    "SourcePath" = "8:<VsdDialogDir>\\VsdFinishedDlg.wid"
+                        "Properties"
+                        {
+                            "BannerBitmap"
+                            {
+                            "Name" = "8:BannerBitmap"
+                            "DisplayName" = "8:#1001"
+                            "Description" = "8:#1101"
+                            "Type" = "3:8"
+                            "ContextData" = "8:Bitmap"
+                            "Attributes" = "3:4"
+                            "Setting" = "3:1"
+                            "UsePlugInResources" = "11:TRUE"
+                            }
+                            "UpdateText"
+                            {
+                            "Name" = "8:UpdateText"
+                            "DisplayName" = "8:#1058"
+                            "Description" = "8:#1158"
+                            "Type" = "3:15"
+                            "ContextData" = "8:"
+                            "Attributes" = "3:0"
+                            "Setting" = "3:1"
+                            "Value" = "8:#1258"
+                            "DefaultValue" = "8:#1258"
+                            "UsePlugInResources" = "11:TRUE"
+                            }
+                        }
+                    }
+                }
+            }
+            "{DF760B10-853B-4699-99F2-AFF7185B4A62}:_31C8261A1EB944E89D7F8964CD1A2349"
             {
             "Name" = "8:#1901"
-            "Sequence" = "3:2"
+            "Sequence" = "3:1"
             "Attributes" = "3:2"
                 "Dialogs"
                 {
-                    "{688940B3-5CA9-4162-8DEE-2993FA9D8CBC}:_1A7BCAA1AEB743DC8866EF58DFAD5DC4"
+                    "{688940B3-5CA9-4162-8DEE-2993FA9D8CBC}:_2A197173E2FA4112B3110A03C618451C"
                     {
                     "Sequence" = "3:100"
                     "DisplayName" = "8:Ход выполнения"
                     "UseDynamicProperties" = "11:TRUE"
                     "IsDependency" = "11:FALSE"
-                    "SourcePath" = "8:<VsdDialogDir>\\VsdAdminProgressDlg.wid"
+                    "SourcePath" = "8:<VsdDialogDir>\\VsdProgressDlg.wid"
                         "Properties"
                         {
                             "BannerBitmap"
@@ -484,38 +533,16 @@
                     }
                 }
             }
-            "{DF760B10-853B-4699-99F2-AFF7185B4A62}:_4FDF7E81E3C843259FEA0EBF329B5B21"
+            "{DF760B10-853B-4699-99F2-AFF7185B4A62}:_62C06D40AED244A39C3C4329AEC5C537"
             {
             "Name" = "8:#1900"
             "Sequence" = "3:2"
             "Attributes" = "3:1"
                 "Dialogs"
                 {
-                    "{688940B3-5CA9-4162-8DEE-2993FA9D8CBC}:_011344A83F294B5B9D8414DEDF0C70F2"
+                    "{688940B3-5CA9-4162-8DEE-2993FA9D8CBC}:_1C91D7953E0D4A60A5F7D8E82D3B2983"
                     {
                     "Sequence" = "3:300"
-                    "DisplayName" = "8:Подтверждение установки"
-                    "UseDynamicProperties" = "11:TRUE"
-                    "IsDependency" = "11:FALSE"
-                    "SourcePath" = "8:<VsdDialogDir>\\VsdAdminConfirmDlg.wid"
-                        "Properties"
-                        {
-                            "BannerBitmap"
-                            {
-                            "Name" = "8:BannerBitmap"
-                            "DisplayName" = "8:#1001"
-                            "Description" = "8:#1101"
-                            "Type" = "3:8"
-                            "ContextData" = "8:Bitmap"
-                            "Attributes" = "3:4"
-                            "Setting" = "3:1"
-                            "UsePlugInResources" = "11:TRUE"
-                            }
-                        }
-                    }
-                    "{688940B3-5CA9-4162-8DEE-2993FA9D8CBC}:_146065C7E4A74EA9A9F7EB65D680B3BC"
-                    {
-                    "Sequence" = "3:200"
                     "DisplayName" = "8:Папка установки"
                     "UseDynamicProperties" = "11:TRUE"
                     "IsDependency" = "11:FALSE"
@@ -535,7 +562,54 @@
                             }
                         }
                     }
-                    "{688940B3-5CA9-4162-8DEE-2993FA9D8CBC}:_428D13A75ABE4DC8A2033E80677F5BB4"
+                    "{688940B3-5CA9-4162-8DEE-2993FA9D8CBC}:_70E148AF48A44EC18E290CC70242934B"
+                    {
+                    "Sequence" = "3:200"
+                    "DisplayName" = "8:Лицензионное соглашение"
+                    "UseDynamicProperties" = "11:TRUE"
+                    "IsDependency" = "11:FALSE"
+                    "SourcePath" = "8:<VsdDialogDir>\\VsdAdminLicenseDlg.wid"
+                        "Properties"
+                        {
+                            "BannerBitmap"
+                            {
+                            "Name" = "8:BannerBitmap"
+                            "DisplayName" = "8:#1001"
+                            "Description" = "8:#1101"
+                            "Type" = "3:8"
+                            "ContextData" = "8:Bitmap"
+                            "Attributes" = "3:4"
+                            "Setting" = "3:1"
+                            "UsePlugInResources" = "11:TRUE"
+                            }
+                            "EulaText"
+                            {
+                            "Name" = "8:EulaText"
+                            "DisplayName" = "8:#1008"
+                            "Description" = "8:#1108"
+                            "Type" = "3:6"
+                            "ContextData" = "8:"
+                            "Attributes" = "3:0"
+                            "Setting" = "3:2"
+                            "Value" = "8:_40D13B88EAF1490089FB9D73070F6D70"
+                            "UsePlugInResources" = "11:TRUE"
+                            }
+                            "Sunken"
+                            {
+                            "Name" = "8:Sunken"
+                            "DisplayName" = "8:#1007"
+                            "Description" = "8:#1107"
+                            "Type" = "3:5"
+                            "ContextData" = "8:4;True=4;False=0"
+                            "Attributes" = "3:0"
+                            "Setting" = "3:0"
+                            "Value" = "3:4"
+                            "DefaultValue" = "3:4"
+                            "UsePlugInResources" = "11:TRUE"
+                            }
+                        }
+                    }
+                    "{688940B3-5CA9-4162-8DEE-2993FA9D8CBC}:_70E53C74A6014DAC92CBA79947D6D402"
                     {
                     "Sequence" = "3:100"
                     "DisplayName" = "8:Добро пожаловать!"
@@ -583,16 +657,38 @@
                             }
                         }
                     }
+                    "{688940B3-5CA9-4162-8DEE-2993FA9D8CBC}:_BB51BAD0B02E47D499CC2F4D2614833E"
+                    {
+                    "Sequence" = "3:400"
+                    "DisplayName" = "8:Подтверждение установки"
+                    "UseDynamicProperties" = "11:TRUE"
+                    "IsDependency" = "11:FALSE"
+                    "SourcePath" = "8:<VsdDialogDir>\\VsdAdminConfirmDlg.wid"
+                        "Properties"
+                        {
+                            "BannerBitmap"
+                            {
+                            "Name" = "8:BannerBitmap"
+                            "DisplayName" = "8:#1001"
+                            "Description" = "8:#1101"
+                            "Type" = "3:8"
+                            "ContextData" = "8:Bitmap"
+                            "Attributes" = "3:4"
+                            "Setting" = "3:1"
+                            "UsePlugInResources" = "11:TRUE"
+                            }
+                        }
+                    }
                 }
             }
-            "{DF760B10-853B-4699-99F2-AFF7185B4A62}:_5CC64ADF78F94166BC5DFAD70826BFCB"
+            "{DF760B10-853B-4699-99F2-AFF7185B4A62}:_6D828884D24D433E86209B9687788FF3"
             {
             "Name" = "8:#1902"
             "Sequence" = "3:2"
             "Attributes" = "3:3"
                 "Dialogs"
                 {
-                    "{688940B3-5CA9-4162-8DEE-2993FA9D8CBC}:_B5CBE01E2B9A47049F2F4E061305AFC2"
+                    "{688940B3-5CA9-4162-8DEE-2993FA9D8CBC}:_22C386A7CFB242BDBB6DAFF2A0007414"
                     {
                     "Sequence" = "3:100"
                     "DisplayName" = "8:Готово"
@@ -616,76 +712,20 @@
                     }
                 }
             }
-            "{DF760B10-853B-4699-99F2-AFF7185B4A62}:_8DA0393179CF4E8E9CCBD549BC6534D1"
-            {
-            "Name" = "8:#1902"
-            "Sequence" = "3:1"
-            "Attributes" = "3:3"
-                "Dialogs"
-                {
-                    "{688940B3-5CA9-4162-8DEE-2993FA9D8CBC}:_AF046E59905744669193D98B804D7CC5"
-                    {
-                    "Sequence" = "3:100"
-                    "DisplayName" = "8:Готово"
-                    "UseDynamicProperties" = "11:TRUE"
-                    "IsDependency" = "11:FALSE"
-                    "SourcePath" = "8:<VsdDialogDir>\\VsdFinishedDlg.wid"
-                        "Properties"
-                        {
-                            "BannerBitmap"
-                            {
-                            "Name" = "8:BannerBitmap"
-                            "DisplayName" = "8:#1001"
-                            "Description" = "8:#1101"
-                            "Type" = "3:8"
-                            "ContextData" = "8:Bitmap"
-                            "Attributes" = "3:4"
-                            "Setting" = "3:1"
-                            "UsePlugInResources" = "11:TRUE"
-                            }
-                            "UpdateText"
-                            {
-                            "Name" = "8:UpdateText"
-                            "DisplayName" = "8:#1058"
-                            "Description" = "8:#1158"
-                            "Type" = "3:15"
-                            "ContextData" = "8:"
-                            "Attributes" = "3:0"
-                            "Setting" = "3:1"
-                            "Value" = "8:#1258"
-                            "DefaultValue" = "8:#1258"
-                            "UsePlugInResources" = "11:TRUE"
-                            }
-                        }
-                    }
-                }
-            }
-            "{2479F3F5-0309-486D-8047-8187E2CE5BA0}:_8F23E64E817F42A8938C20C13BB04F42"
-            {
-            "UseDynamicProperties" = "11:FALSE"
-            "IsDependency" = "11:FALSE"
-            "SourcePath" = "8:<VsdDialogDir>\\VsdUserInterface.wim"
-            }
-            "{2479F3F5-0309-486D-8047-8187E2CE5BA0}:_ABF1B929CF17401BBAB1507A4D127153"
-            {
-            "UseDynamicProperties" = "11:FALSE"
-            "IsDependency" = "11:FALSE"
-            "SourcePath" = "8:<VsdDialogDir>\\VsdBasicDialogs.wim"
-            }
-            "{DF760B10-853B-4699-99F2-AFF7185B4A62}:_E0818C254243402381783DB5D7CCA9C5"
+            "{DF760B10-853B-4699-99F2-AFF7185B4A62}:_78F423FEE1BC4FB8AE2B16E80FBF9966"
             {
             "Name" = "8:#1901"
-            "Sequence" = "3:1"
+            "Sequence" = "3:2"
             "Attributes" = "3:2"
                 "Dialogs"
                 {
-                    "{688940B3-5CA9-4162-8DEE-2993FA9D8CBC}:_9E41FA7B047F4726A86CE25576A5C90F"
+                    "{688940B3-5CA9-4162-8DEE-2993FA9D8CBC}:_6CA7FE9424D54197A028889475871610"
                     {
                     "Sequence" = "3:100"
                     "DisplayName" = "8:Ход выполнения"
                     "UseDynamicProperties" = "11:TRUE"
                     "IsDependency" = "11:FALSE"
-                    "SourcePath" = "8:<VsdDialogDir>\\VsdProgressDlg.wid"
+                    "SourcePath" = "8:<VsdDialogDir>\\VsdAdminProgressDlg.wid"
                         "Properties"
                         {
                             "BannerBitmap"
@@ -716,86 +756,28 @@
                     }
                 }
             }
-            "{DF760B10-853B-4699-99F2-AFF7185B4A62}:_F839D27B802E4CA4B2EA0708C12F7B48"
+            "{2479F3F5-0309-486D-8047-8187E2CE5BA0}:_92D82353A94647FFA34C78B4587C6B89"
+            {
+            "UseDynamicProperties" = "11:FALSE"
+            "IsDependency" = "11:FALSE"
+            "SourcePath" = "8:<VsdDialogDir>\\VsdBasicDialogs.wim"
+            }
+            "{2479F3F5-0309-486D-8047-8187E2CE5BA0}:_95F8F43AF8CC40DD8370661296D29F03"
+            {
+            "UseDynamicProperties" = "11:FALSE"
+            "IsDependency" = "11:FALSE"
+            "SourcePath" = "8:<VsdDialogDir>\\VsdUserInterface.wim"
+            }
+            "{DF760B10-853B-4699-99F2-AFF7185B4A62}:_B35DD24333CE47D087784C15D8644F7C"
             {
             "Name" = "8:#1900"
             "Sequence" = "3:1"
             "Attributes" = "3:1"
                 "Dialogs"
                 {
-                    "{688940B3-5CA9-4162-8DEE-2993FA9D8CBC}:_54ED91C530C74C19A4E75C54D88F756D"
+                    "{688940B3-5CA9-4162-8DEE-2993FA9D8CBC}:_53DA8C9CB9A04409A64A4FA26C9DC3F8"
                     {
                     "Sequence" = "3:300"
-                    "DisplayName" = "8:Подтверждение установки"
-                    "UseDynamicProperties" = "11:TRUE"
-                    "IsDependency" = "11:FALSE"
-                    "SourcePath" = "8:<VsdDialogDir>\\VsdConfirmDlg.wid"
-                        "Properties"
-                        {
-                            "BannerBitmap"
-                            {
-                            "Name" = "8:BannerBitmap"
-                            "DisplayName" = "8:#1001"
-                            "Description" = "8:#1101"
-                            "Type" = "3:8"
-                            "ContextData" = "8:Bitmap"
-                            "Attributes" = "3:4"
-                            "Setting" = "3:1"
-                            "UsePlugInResources" = "11:TRUE"
-                            }
-                        }
-                    }
-                    "{688940B3-5CA9-4162-8DEE-2993FA9D8CBC}:_7AB5331474F34F8789147C536DB4EF89"
-                    {
-                    "Sequence" = "3:100"
-                    "DisplayName" = "8:Добро пожаловать!"
-                    "UseDynamicProperties" = "11:TRUE"
-                    "IsDependency" = "11:FALSE"
-                    "SourcePath" = "8:<VsdDialogDir>\\VsdWelcomeDlg.wid"
-                        "Properties"
-                        {
-                            "BannerBitmap"
-                            {
-                            "Name" = "8:BannerBitmap"
-                            "DisplayName" = "8:#1001"
-                            "Description" = "8:#1101"
-                            "Type" = "3:8"
-                            "ContextData" = "8:Bitmap"
-                            "Attributes" = "3:4"
-                            "Setting" = "3:1"
-                            "UsePlugInResources" = "11:TRUE"
-                            }
-                            "CopyrightWarning"
-                            {
-                            "Name" = "8:CopyrightWarning"
-                            "DisplayName" = "8:#1002"
-                            "Description" = "8:#1102"
-                            "Type" = "3:3"
-                            "ContextData" = "8:"
-                            "Attributes" = "3:0"
-                            "Setting" = "3:1"
-                            "Value" = "8:#1202"
-                            "DefaultValue" = "8:#1202"
-                            "UsePlugInResources" = "11:TRUE"
-                            }
-                            "Welcome"
-                            {
-                            "Name" = "8:Welcome"
-                            "DisplayName" = "8:#1003"
-                            "Description" = "8:#1103"
-                            "Type" = "3:3"
-                            "ContextData" = "8:"
-                            "Attributes" = "3:0"
-                            "Setting" = "3:1"
-                            "Value" = "8:#1203"
-                            "DefaultValue" = "8:#1203"
-                            "UsePlugInResources" = "11:TRUE"
-                            }
-                        }
-                    }
-                    "{688940B3-5CA9-4162-8DEE-2993FA9D8CBC}:_EFA2B5A3BE9348F3942FD8A062881EC9"
-                    {
-                    "Sequence" = "3:200"
                     "DisplayName" = "8:Папка установки"
                     "UseDynamicProperties" = "11:TRUE"
                     "IsDependency" = "11:FALSE"
@@ -828,6 +810,123 @@
                             }
                         }
                     }
+                    "{688940B3-5CA9-4162-8DEE-2993FA9D8CBC}:_A962DFCAADA8472CB17C15D47BBA0740"
+                    {
+                    "Sequence" = "3:310"
+                    "DisplayName" = "8:Подтверждение установки"
+                    "UseDynamicProperties" = "11:TRUE"
+                    "IsDependency" = "11:FALSE"
+                    "SourcePath" = "8:<VsdDialogDir>\\VsdConfirmDlg.wid"
+                        "Properties"
+                        {
+                            "BannerBitmap"
+                            {
+                            "Name" = "8:BannerBitmap"
+                            "DisplayName" = "8:#1001"
+                            "Description" = "8:#1101"
+                            "Type" = "3:8"
+                            "ContextData" = "8:Bitmap"
+                            "Attributes" = "3:4"
+                            "Setting" = "3:1"
+                            "UsePlugInResources" = "11:TRUE"
+                            }
+                        }
+                    }
+                    "{688940B3-5CA9-4162-8DEE-2993FA9D8CBC}:_AEA454A906324FDFB6B7B79DF52A838C"
+                    {
+                    "Sequence" = "3:200"
+                    "DisplayName" = "8:Лицензионное соглашение"
+                    "UseDynamicProperties" = "11:TRUE"
+                    "IsDependency" = "11:FALSE"
+                    "SourcePath" = "8:<VsdDialogDir>\\VsdLicenseDlg.wid"
+                        "Properties"
+                        {
+                            "BannerBitmap"
+                            {
+                            "Name" = "8:BannerBitmap"
+                            "DisplayName" = "8:#1001"
+                            "Description" = "8:#1101"
+                            "Type" = "3:8"
+                            "ContextData" = "8:Bitmap"
+                            "Attributes" = "3:4"
+                            "Setting" = "3:1"
+                            "UsePlugInResources" = "11:TRUE"
+                            }
+                            "EulaText"
+                            {
+                            "Name" = "8:EulaText"
+                            "DisplayName" = "8:#1008"
+                            "Description" = "8:#1108"
+                            "Type" = "3:6"
+                            "ContextData" = "8:"
+                            "Attributes" = "3:0"
+                            "Setting" = "3:2"
+                            "Value" = "8:_40D13B88EAF1490089FB9D73070F6D70"
+                            "UsePlugInResources" = "11:TRUE"
+                            }
+                            "Sunken"
+                            {
+                            "Name" = "8:Sunken"
+                            "DisplayName" = "8:#1007"
+                            "Description" = "8:#1107"
+                            "Type" = "3:5"
+                            "ContextData" = "8:4;True=4;False=0"
+                            "Attributes" = "3:0"
+                            "Setting" = "3:0"
+                            "Value" = "3:4"
+                            "DefaultValue" = "3:4"
+                            "UsePlugInResources" = "11:TRUE"
+                            }
+                        }
+                    }
+                    "{688940B3-5CA9-4162-8DEE-2993FA9D8CBC}:_BD3FEF5A2DF54ECFBCE8A9C017A1F31E"
+                    {
+                    "Sequence" = "3:100"
+                    "DisplayName" = "8:Добро пожаловать!"
+                    "UseDynamicProperties" = "11:TRUE"
+                    "IsDependency" = "11:FALSE"
+                    "SourcePath" = "8:<VsdDialogDir>\\VsdWelcomeDlg.wid"
+                        "Properties"
+                        {
+                            "BannerBitmap"
+                            {
+                            "Name" = "8:BannerBitmap"
+                            "DisplayName" = "8:#1001"
+                            "Description" = "8:#1101"
+                            "Type" = "3:8"
+                            "ContextData" = "8:Bitmap"
+                            "Attributes" = "3:4"
+                            "Setting" = "3:1"
+                            "UsePlugInResources" = "11:TRUE"
+                            }
+                            "CopyrightWarning"
+                            {
+                            "Name" = "8:CopyrightWarning"
+                            "DisplayName" = "8:#1002"
+                            "Description" = "8:#1102"
+                            "Type" = "3:3"
+                            "ContextData" = "8:"
+                            "Attributes" = "3:0"
+                            "Setting" = "3:2"
+                            "Value" = "8:ВНИМАНИЕ: Данная компьютерная программа защищена законом об авторском праве и международными договорами. Несанкционированное копирование или распространение данной программы или любой ее части может повлечь за собой серьезные гражданские или уголовные наказания и будет преследоваться по закону в максимально возможной степени."
+                            "DefaultValue" = "8:#1202"
+                            "UsePlugInResources" = "11:TRUE"
+                            }
+                            "Welcome"
+                            {
+                            "Name" = "8:Welcome"
+                            "DisplayName" = "8:#1003"
+                            "Description" = "8:#1103"
+                            "Type" = "3:3"
+                            "ContextData" = "8:"
+                            "Attributes" = "3:0"
+                            "Setting" = "3:2"
+                            "Value" = "8:Программа установки проведет вас по шагам, необходимым для установки [ProductName] на ваш компьютер."
+                            "DefaultValue" = "8:#1203"
+                            "UsePlugInResources" = "11:TRUE"
+                            }
+                        }
+                    }
                 }
             }
         }
@@ -836,12 +935,12 @@
         }
         "ProjectOutput"
         {
-            "{5259A561-127C-4D43-A0A1-72F10C7B3BF8}:_36464A7636A34753B0B5DD5126AC9479"
+            "{5259A561-127C-4D43-A0A1-72F10C7B3BF8}:_9DAA5F2417F045EA997802FBE8A6F50D"
             {
-            "SourcePath" = "8:..\\EBM_Forms\\obj\\Debug\\EBM_Forms.exe"
+            "SourcePath" = "8:..\\EBM_Forms\\obj\\Release\\EBM_Forms.exe"
             "TargetName" = "8:"
             "Tag" = "8:"
-            "Folder" = "8:_8805DC02A4EF4A62A3CF7BC70460F15B"
+            "Folder" = "8:_9C3239FAE7B149008B432B393889A18B"
             "Condition" = "8:"
             "Transitive" = "11:FALSE"
             "Vital" = "11:TRUE"
